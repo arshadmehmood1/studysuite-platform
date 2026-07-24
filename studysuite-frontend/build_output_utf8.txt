@@ -1,0 +1,114 @@
+﻿[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32mΓ£ô[39m 1953 modules transformed.
+node.exe : 
+[31mΓ£ù[39m Build 
+failed in 4.60s
+At line:1 char:1
++ & "C:\/node.exe" "C:\
+/node_modules/npm/bin/n
+px-cli.js" vite build
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: ([31mΓ£ù[39m   
+  Build failed in 4    
+.60s:String) [], R    
+emoteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+[31merror during 
+build:
+[31msrc/tools/pdf/Merg
+ePdf.jsx (3:9): 
+"mergePdfs" is not 
+exported by "src/servic
+es/pdfService.js", 
+imported by "src/tools/
+pdf/MergePdf.jsx".[31m
+file: [36mD:/studysuit
+e/studysuite-frontend/s
+rc/tools/pdf/MergePdf.j
+sx:3:9[31m
+[33m
+1: import React, { 
+useState, useRef } 
+from 'react';
+2: import { 
+UploadCloud, File as 
+FileIcon, Trash2, 
+ArrowRight, 
+CheckCircle2, Loader2 
+} from 'lucide-react';
+3: import { mergePdfs 
+} from '../../services/
+pdfService';
+            ^
+4: 
+5: const MergePdf = () 
+=> {
+[31m
+    at getRollupError (
+file:///D:/studysuite/s
+tudysuite-frontend/node
+_modules/rollup/dist/es
+/shared/parseAst.js:402
+:41)
+    at error (file:///D
+:/studysuite/studysuite
+-frontend/node_modules/
+rollup/dist/es/shared/p
+arseAst.js:398:42)
+    at Module.error (fi
+le:///D:/studysuite/stu
+dysuite-frontend/node_m
+odules/rollup/dist/es/s
+hared/node-entry.js:170
+40:16)
+    at 
+Module.traceVariable (f
+ile:///D:/studysuite/st
+udysuite-frontend/node_
+modules/rollup/dist/es/
+shared/node-entry.js:17
+452:29)
+    at ModuleScope.find
+Variable (file:///D:/st
+udysuite/studysuite-fro
+ntend/node_modules/roll
+up/dist/es/shared/node-
+entry.js:15070:39)
+    at ReturnValueScope
+.findVariable (file:///
+D:/studysuite/studysuit
+e-frontend/node_modules
+/rollup/dist/es/shared/
+node-entry.js:5673:38)
+    at FunctionBodyScop
+e.findVariable (file://
+/D:/studysuite/studysui
+te-frontend/node_module
+s/rollup/dist/es/shared
+/node-entry.js:5673:38)
+    at ReturnValueScope
+.findVariable (file:///
+D:/studysuite/studysuit
+e-frontend/node_modules
+/rollup/dist/es/shared/
+node-entry.js:5673:38)
+    at FunctionBodyScop
+e.findVariable (file://
+/D:/studysuite/studysui
+te-frontend/node_module
+s/rollup/dist/es/shared
+/node-entry.js:5673:38)
+    at BlockScope.findV
+ariable (file:///D:/stu
+dysuite/studysuite-fron
+tend/node_modules/rollu
+p/dist/es/shared/node-e
+ntry.js:5673:38)[39m
